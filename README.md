@@ -1,6 +1,6 @@
 # Air Quality Monitoring with Big Data Streaming
 
-We built this for our Big Data Analysis course (4CS101ME25). It takes old air-quality data, replays it like a live feed, and shows pollution levels and hotspots on a dashboard that updates by itself.
+We built this for our Big Data Analysis . It takes old air-quality data, replays it like a live feed, and shows pollution levels and hotspots on a dashboard that updates by itself.
 
 The data is historical, so this is a **streaming simulation**, not live sensors. The streaming part (Kafka + Spark) is real though.
 
@@ -135,9 +135,3 @@ Then open the link Streamlit prints (usually http://localhost:8501).
 - Add a map for hotspots
 - Try better models for the Critical class
 
-## Team
-
-- Rudra Dudhat (24bam021)
-- Dhruvi Sangani (24bam022)
-
-B.Tech CSE (AI & ML), Semester 5, 2026
